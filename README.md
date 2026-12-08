@@ -1,6 +1,15 @@
 
-# Droidchitect
+# Droidchitect-mod
 
+> Personnal fork and modification of [PrajjwalS/Droidchitect](https://github.com/PrajjwalS/Droidchitect), maintained by [olaquetal](https://github.com/olaquetal).
+> This fork adds ID:Core V3 support and further improvements.
+> All credit for the original app goes to PrajjwalS.
+
+**Compatibility:** tested on ID:Core V3. V4 should work as in the original app, but is untested here: feedback welcome.
+
+**Install:** get the latest APK from the [Releases](../../releases) page. It installs alongside the original app (different package name), so patches must be exported from one and imported into the other.
+
+---
 > Reverse Engineered, Low-latency Android controller and live-performance patch manager for Blackstar ID:Core V4 amplifiers.
 
 

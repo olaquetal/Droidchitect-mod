@@ -111,7 +111,7 @@ public class AmpState {
                 break;
         }
 
-        boolean harmonic = effects.modulation.adjust2 == 1;
+        boolean harmonic = effects.modulation.adjust2 == 0;
 
         String modExtra = "";
 

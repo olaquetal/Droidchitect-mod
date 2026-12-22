@@ -10,7 +10,7 @@
   "bass": 65,
   "middle": 78,
   "treble": 55,
-  "isf": 35,
+  "isf": 100,
   "resonance": 55,
   "presence": 60,
   "noiseGateEnabled": true,

@@ -293,7 +293,7 @@ public class EffectsPageController {
 
         else if (type == 3) {
 
-            boolean harmonic = ampState.getModulationParam2() == 0;
+            boolean harmonic = ampState.getModulationParam2() == 1;
 
             switchModHarmonic.setChecked(harmonic);
 

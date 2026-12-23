@@ -130,7 +130,7 @@ public class Patch {
         }
 
         boolean harmonic =
-                modulationParam2 == 0;
+                modulationParam2 == 1;
 
         String modExtra = "";
 

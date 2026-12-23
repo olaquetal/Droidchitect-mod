@@ -85,14 +85,14 @@ All amplifier values are integer ranges.
 
 # Modulation
 
-| Field | Type | Range                                                                                                            |
-|---|---|------------------------------------------------------------------------------------------------------------------|
-| modulationEnabled | boolean | true/false                                                                                                       |
-| modulationType | integer | 0–3                                                                                                              |
-| modulationParam1 | integer | 0–31                                                                                                             |
-| modulationParam2 | integer | For modulationType 1 and 2: 0–127<br>For modulationType 3 (Tremolo): 0 (harmonic enabled), 1 (harmonic disabled)|
-| modulationParam3 | integer | 0–127                                                                                                            |
-| modulationParam4 | integer | 0–127                                                                                                            |
+| Field | Type | Range |
+|---|---|---|
+| modulationEnabled | boolean | true/false |
+| modulationType | integer | 0–3 |
+| modulationParam1 | integer | 0–31 |
+| modulationParam2 | integer | 0–127 |
+| modulationParam3 | integer | 0–127 |
+| modulationParam4 | integer | 0–127 |
 
 ## Modulation Parameter Mapping
 

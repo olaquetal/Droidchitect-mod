@@ -138,13 +138,6 @@ public class PatchLoader {
             mismatches++;
         }
 
-        if (patch.volume != state.getVolume()) {
-            if (!sendCommand(() -> controller.setVolume(patch.volume), comm_delay)) {
-                return mismatches;
-            }
-            mismatches++;
-        }
-
         if (patch.bass != state.getBass()) {
             if (!sendCommand(() -> controller.setBass(patch.bass), comm_delay)) {
                 return mismatches;

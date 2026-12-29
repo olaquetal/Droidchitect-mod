@@ -226,7 +226,6 @@ public class Patch {
                 voice == state.getVoice() &&
 
                         gain == state.getGain() &&
-                        volume == state.getVolume() &&
 
                         bass == state.getBass() &&
                         middle == state.getMiddle() &&

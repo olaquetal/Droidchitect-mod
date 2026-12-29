@@ -174,6 +174,8 @@ Droidchitect includes a complete portable patch ecosystem.
 - Corruption and sanity checks
 - Tap on Any Patch Card or Live Patch Card to show full Patch Summary
 - Download Some Patches from the sample patches folder and just export them!
+> **Note (since 1.5.1):** loading a patch no longer changes the amp volume.
+> The `volume` field is still saved in patch files, for compatibility, but ignored.
 
 ### Patch Management
 - Fast RecyclerView-based rendering

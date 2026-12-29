@@ -45,7 +45,7 @@ Schema Version:
   "treble": 63,
   "version": 1,
   "voice": 4,
-  "volume": 44
+  "volume": 44 
 }
 ```
 
@@ -73,7 +73,7 @@ All amplifier values are integer ranges.
 |---|---|
 | voice | 0–5 |
 | gain | 0–127 |
-| volume | 0–127 |
+| volume `required, but not applied when the patch is loaded (Droidchitect-mod 1.5.1+)` | 0–127 |   
 | bass | 0–127 |
 | middle | 0–127 |
 | treble | 0–127 |

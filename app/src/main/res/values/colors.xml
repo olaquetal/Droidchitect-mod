@@ -8,5 +8,5 @@
     <color name="fg_tertiary">#3B3B3B</color>
     <color name="text_primary">#FFFFFF</color>
     <color name="text_secondary">#AAAAAA</color>
-
+    <color name="knob_label">#444444</color>
 </resources>

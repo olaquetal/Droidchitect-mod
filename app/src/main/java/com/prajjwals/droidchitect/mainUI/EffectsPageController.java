@@ -99,6 +99,7 @@ public class EffectsPageController {
 
     private final View modTypes;
     private final View modControls;
+    private final View slotModRight;
 
     private final Button typePhaser;
     private final Button typeChorus;
@@ -190,6 +191,7 @@ public class EffectsPageController {
         switchModHarmonic =
                 root.findViewById(R.id.switch_mod_harmonic);
 
+        slotModRight = root.findViewById(R.id.slot_mod_right);
     }
 
     // =========================================================
@@ -253,6 +255,7 @@ public class EffectsPageController {
         knobMod4.setVisibility(View.VISIBLE);
 
         switchModHarmonic.setVisibility(View.GONE);
+        slotModRight.setVisibility(type == 1 || type == 3 ? View.VISIBLE : View.GONE);
 
         // =====================================================
         // PHASER

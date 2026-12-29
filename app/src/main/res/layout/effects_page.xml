@@ -187,12 +187,34 @@
             <com.rejowan.rotaryknob.RotaryKnob
                 android:id="@+id/knob_mod_1"
                 style="@style/AmpKnob"
+                android:layout_width="0dp"
                 app:label_text="MOD1" />
 
-            <com.rejowan.rotaryknob.RotaryKnob
-                android:id="@+id/knob_mod_2"
-                style="@style/AmpKnob"
-                app:label_text="MOD2" />
+            <FrameLayout
+                android:id="@+id/slot_mod_right"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_gravity="center_vertical">
+
+                <com.rejowan.rotaryknob.RotaryKnob
+                    android:id="@+id/knob_mod_2"
+                    style="@style/AmpKnob"
+                    android:layout_width="match_parent"
+                    app:label_text="MOD2" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switch_mod_harmonic"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Harmonic"
+                    android:textColor="@color/knob_label"
+                    app:thumbTint="@color/text_primary"
+                    app:trackTint="@color/switch_track_colors"
+                    android:visibility="gone"/>
+
+            </FrameLayout>
 
         </LinearLayout>
 
@@ -215,17 +237,6 @@
                 app:label_text="MOD4" />
 
         </LinearLayout>
-
-        <!-- HARMONIC SWITCH -->
-        <com.google.android.material.materialswitch.MaterialSwitch
-            android:id="@+id/switch_mod_harmonic"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            app:thumbTint="@color/text_primary"
-            android:layout_marginTop="12dp"
-            android:text="Harmonic"
-            app:trackTint="@color/switch_track_colors"
-            android:visibility="gone"/>
 
     </LinearLayout>
 
